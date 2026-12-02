@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Yash%20Sharma&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Data%20Analytics%20%7C%20Machine%20Learning%20%7C%20AI%20%26%20Data%20Engineering&descAlignY=60&descColor=a78bfa&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Yash%20Sharma&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Data%20Analytics%20%7C%20Machine%20Learning%20%7C%20AI%20and%20Data%20Engineering&descAlignY=60&descColor=a78bfa&animation=fadeIn" />
 
 <!-- Typing animation -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+end-to-end+ML+pipelines+%F0%9F%A4%96;Transforming+data+into+business+insights+%F0%9F%93%8A;Building+LLM+apps+%26+data+pipelines+%F0%9F%9A%80;Data+Analytics+graduate+%40+DSEU+%F0%9F%8E%93)](https://git.io/typing-svg)
